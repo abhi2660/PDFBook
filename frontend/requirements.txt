@@ -1,0 +1,13 @@
+
+react
+react-dom
+axios
+vite
+
+
+tailwindcss
+postcss
+autoprefixer
+
+
+@vitejs/plugin-react
